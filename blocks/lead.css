@@ -1,0 +1,46 @@
+.lead {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.lead__title {
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 1.04;
+}
+
+.lead__subtitle {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-top: 16px;
+}
+
+.lead__image {
+  width: 100%;
+  margin-top: 24px;
+}
+
+@media (max-width: 1024px) {
+  .lead__title {
+    font-size: 75px;
+    line-height: 1.05;
+  }
+
+  .lead__subtitle {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 544px) {
+  .lead__title {
+    font-size: 40px;
+    line-height: 1.1; /* 44/40 */
+  }
+
+  .lead__subtitle {
+    font-size: 16px;
+    line-height: 1.25; /* 20/16 */
+  }
+}

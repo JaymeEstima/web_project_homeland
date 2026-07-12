@@ -1,0 +1,46 @@
+.intro__title {
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.07;
+  margin-top: 40px;
+  margin-bottom: 24px;
+}
+
+.intro__text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.63;
+  margin-bottom: 16px;
+}
+
+.intro__text--quote {
+  font-size: 24px;
+  line-height: 1.42;
+  margin-bottom: 8px; /* menos espaço, já que a assinatura vem logo em seguida */
+}
+
+.intro__text--author {
+  font-size: 24px;
+  line-height: 1.42;
+  text-align: right;
+  margin-bottom: 32px; /* mais espaço antes do parágrafo final */
+}
+
+@media (max-width: 1024px) {
+  .intro__title {
+    font-size: 45px;
+    line-height: 1.09;
+  }
+}
+
+@media (max-width: 544px) {
+  .intro__title {
+    font-size: 32px;
+    line-height: 1.09;
+  }
+
+  .intro__text--quote,
+  .intro__text--author {
+    line-height: 1.25;
+  }
+}
