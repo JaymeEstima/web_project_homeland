@@ -20,13 +20,13 @@
   margin-bottom: 92px;
 }
 
-.intro__text--quote {
+.intro__text_quote {
   font-size: 24px;
   line-height: 1.42;
   margin-bottom: 10px;
 }
 
-.intro__text--author {
+.intro__text_author {
   font-size: 24px;
   line-height: 1.42;
   text-align: right;
@@ -46,8 +46,8 @@
     line-height: 1.09;
   }
 
-  .intro__text--quote,
-  .intro__text--author {
+  .intro__text_quote,
+  .intro__text_author {
     line-height: 1.25;
   }
 }
