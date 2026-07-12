@@ -23,4 +23,4 @@ O principal desafio desse projeto foi aprender a transformar um design do Figma 
 
 ## Link do projeto
 
-[Ver projeto no GitHub Pages](#) <!-- vou atualizar esse link depois de publicar -->
+[Ver projeto no GitHub Pages](https://jaymeestima.github.io/web_project_homeland/)
