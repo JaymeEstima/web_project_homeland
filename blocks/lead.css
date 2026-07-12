@@ -1,4 +1,8 @@
 .lead {
+  max-width: 984px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
   text-align: center;
   padding-top: 90px;
 }
@@ -26,17 +30,16 @@
     font-size: 75px;
     line-height: 1.05;
   }
-
 }
 
 @media (max-width: 544px) {
   .lead__title {
     font-size: 40px;
-    line-height: 1.1; /* 44/40 */
+    line-height: 1.1;
   }
 
   .lead__subtitle {
     font-size: 16px;
-    line-height: 1.25; /* 20/16 */
+    line-height: 1.25;
   }
 }

@@ -1,6 +1,11 @@
 .footer {
+  max-width: 984px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 0;
+  padding-bottom: 24px;
   text-align: center;
-  padding: 0 0 24px;
   font-size: 14px;
   color: #ffffff;
 }

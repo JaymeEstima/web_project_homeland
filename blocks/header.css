@@ -1,11 +1,11 @@
-.logo {
+.header {
   display: flex;
   align-items: center;
   justify-content: center;
   padding-top: 34px;
 }
 
-.logo__icon {
+.header__logo {
   width: 254px;
   height: 70px;
 }
