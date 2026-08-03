@@ -17,7 +17,6 @@
   font-size: 16px;
   font-weight: 400;
   line-height: 1.63;
-  margin-bottom: 92px;
 }
 
 .intro__text_quote {
@@ -34,6 +33,10 @@
 }
 
 @media (max-width: 1024px) {
+  .intro {
+    padding-right: 24px;
+  }
+
   .intro__title {
     font-size: 45px;
     line-height: 1.09;
@@ -41,6 +44,10 @@
 }
 
 @media (max-width: 544px) {
+  .intro {
+    padding-right: 16px;
+  }
+
   .intro__title {
     font-size: 32px;
     line-height: 1.09;

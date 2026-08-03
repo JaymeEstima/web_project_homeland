@@ -19,7 +19,7 @@
 
 .place__meta {
   grid-area: meta;
-  align-self: start;
+  align-self: end;
 }
 
 .place__label {
